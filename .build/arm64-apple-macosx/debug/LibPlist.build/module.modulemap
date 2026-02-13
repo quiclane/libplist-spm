@@ -1,4 +1,0 @@
-module LibPlist {
-    umbrella "/Users/admin/Desktop/libplist-spm/Sources/LibPlist/include"
-    export *
-}
