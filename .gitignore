@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+DerivedData/
+*.o
+*.d
+*.pcm
+*.idx
+*.lock
+*.timestamp
